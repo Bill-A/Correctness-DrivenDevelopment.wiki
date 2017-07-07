@@ -37,3 +37,12 @@ BDD / TDD, applied successfully, combines the efforts of the whole team, busines
 
 ![BDD into TDD](./assets/images/BDD_into_TDD.png)
 
+## Where do I get more information on BDD and TDD?
+
+Kent Beck and Dan North are the thought leaders behind the development of TDD and BDD,
+respectively. Below are links to several articles that will provide excellent back story on both methodologies.
+
+* [Testers in TDD teams](https://www.infoq.com/articles/testers-TDD-teams)
+* [Notes on "Test-Driven Development by Example" by Kent Beck](https://stanislaw.github.io/2016/01/25/notes-on-test-driven-development-by-example-by-kent-beck.html)
+* [Dan North on Behavior Driven Development](https://www.infoq.com/interviews/dan-north-bdd)
+* [BDD IS LIKE TDD IF ...](https://dannorth.net/2012/05/31/bdd-is-like-tdd-if/)
