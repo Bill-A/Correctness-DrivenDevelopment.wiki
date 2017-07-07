@@ -6,7 +6,7 @@ With the conversion of the legacy Batch Payroll System into a real-time mobile w
 And BDD is all about opportunities to improve communication. The purpose of writing down examples (i.e. scenarios) in everyday human language is to make things clearer, reduce ambiguity, and most importantly encourage conversations between developers, testers, business experts, and anyone else involved in the project. This allows everyone to agree on the thing we are building, what is the right thing to build.
 
 
-## We received lots of Excuses at the suggestion of BDD / TDD 
+## And received lots of Excuses 
 
 ### Developers:
 
