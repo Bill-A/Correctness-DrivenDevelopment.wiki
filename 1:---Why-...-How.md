@@ -35,7 +35,7 @@ Our team based workflow will be to first create a Collaborative Charter and then
 
 BDD / TDD, applied successfully, combines the efforts of the whole team, business person, a test and software engineer, so consider this workflow. For each feature, first express its behavior in business language, then write a test to express the behavior, run it, watch it fail. Next, conceptualize a solution by either writing the actual code (if straight forward) and you're finish. Or in some situations you will solve implementing the behaviors by writing a small test of the implementation, run it and watch it fail, then write enough code to implement the behavior (make the test pass). Sound confusing? Sound hard? Let's examine this closer.
 
-![BDD into TDD](blob/master/public/assets/images/BDD_into_TDD.png)
+![BDD into TDD](./public/assets/images/BDD_into_TDD.png)
 
 ## Where do I get more information on BDD and TDD?
 
