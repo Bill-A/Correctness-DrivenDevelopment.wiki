@@ -49,43 +49,6 @@ The mobile web app enables employees to quickly and easily access timesheets, pa
 ![circa 2017](https://github.com/Bill-A/Correctness-DrivenDevelopment/blob/master/public/assets/images/Payroll_to_mPayroll_2017_V4.png)
 
 
-## We suggested the development team use a BDD / TDD workflow
-
-With the conversion of the legacy Batch Payroll System into a real-time mobile web app, it's time to consider a new way to think about not only development but the testing practices that will be utilized. We advised, "Develop it from the outside in, using tests to express the desired behaviors. Write the tests first and then write the code".
-
-And BDD is all about opportunities to improve communication. The purpose of writing down examples (i.e. scenarios) in everyday human language is to make things clearer, reduce ambiguity, and most importantly encourage conversations between developers, testers, business experts, and anyone else involved in the project. This allows everyone to agree on the thing we are building, what is the right thing to build.
-
-
-## We received lots of Excuses at the suggestion of TDD
-
-### Developers:
-
-* "These is no time to write test cases"
-* "There's no project time allocated to perform unit testing"
-* "It is difficult keeping unit tests up to date"
-* "Deadlines (The DATE) prohibit good testing"
-* "Challenging to know that code is thoroughly tested"
-* "Testers are unfamiliar with coding. They only do manual. They have no visibility into the code operation."
-* "Challenges with early prototyping"
-* "Legacy applications are fragile and difficult to change"
-* "Getting viable test data is difficult"
-* "Business test cases vs code test cases (translation: Testing Business Facing vs Code Facing)"
-* "We'll write unit tests, but after we write the code and only if we have time"
-
-### Testers:
-
-* "We're told that Automating Acceptance Testing could be beneficial, but we don't code and we don't work closely with the developers."
-
-### Senior Management:
-
-"These dates are important to our business; we're committed to them.  And yes, we see the need for change but planning for it takes too much time."
-
-## Why ... How, BDD and TDD
-
-Clearly the above responses are examples of broad organizational dysfunctions. In this presentation we discuss and demonstrate developing from the outside-in using the software engineering practices of Behavior-Driven Development and Test-Driven Development. Clearly the above responses are examples of broad organizational dysfunctions. In this presentation we discuss and demonstrate developing from the outside-in using the software engineering practices of Behavior-Driven Development and Test-Driven Development. The result of combining BDD and TDD is healthy code with well aligned tests that accurately implement business behaviors.
-
-Read More: [Why ... How](https://github.com/Bill-A/Correctness-DrivenDevelopment/wiki/1:---Why-...-How)
-
 ## Getting started
 
 Visit our quick-start guide for setting, using and contributing to mpayroll.
