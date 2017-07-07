@@ -6,7 +6,7 @@ With the conversion of the legacy Batch Payroll System into a real-time mobile w
 And BDD is all about opportunities to improve communication. The purpose of writing down examples (i.e. scenarios) in everyday human language is to make things clearer, reduce ambiguity, and most importantly encourage conversations between developers, testers, business experts, and anyone else involved in the project. This allows everyone to agree on the thing we are building, what is the right thing to build.
 
 
-## We received lots of Excuses at the suggestion of TDD
+## We received lots of Excuses at the suggestion of adopting a BDD / TDD workflow
 
 ### Developers:
 
@@ -30,9 +30,9 @@ And BDD is all about opportunities to improve communication. The purpose of writ
 
 "These dates are important to our business; we're committed to them.  And yes, we see the need for change but planning for it takes too much time."
 
-## Why ... How, BDD and TDD
 
-Clearly the responses are examples of broad organizational dysfunctions. We suggest opportunities to overcome these dysfunctions by approaching development from the outside-in, using the software engineering practices of Behavior-Driven Development and Test-Driven Development. We will demonstrate that the result of combining BDD and TDD is healthy code with well aligned tests that accurately implement business behaviors.
+
+Clearly the above responses are examples of broad organizational dysfunctions. We suggest opportunities to overcome these dysfunctions by approaching development from the outside-in, using the software engineering practices of Behavior-Driven Development and Test-Driven Development. We will demonstrate that the result of combining BDD and TDD is healthy code with well aligned tests that accurately implement business behaviors.
 
 ## BDD ...Why
 
