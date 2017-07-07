@@ -84,10 +84,10 @@ And BDD is all about opportunities to improve communication. The purpose of writ
 
 Clearly the above responses are examples of broad organizational dysfunctions. In this presentation we discuss and demonstrate developing from the outside-in using the software engineering practices of Behavior-Driven Development and Test-Driven Development. Clearly the above responses are examples of broad organizational dysfunctions. In this presentation we discuss and demonstrate developing from the outside-in using the software engineering practices of Behavior-Driven Development and Test-Driven Development. The result of combining BDD and TDD is healthy code with well aligned tests that accurately implement business behaviors.
 
-Read More: [Why ... How, BDD and TDD](https://github.com/grellinger/payroll/wiki/2---Why-...-How,-BDD-and-TDD)
+Read More: [Why ... How](https://github.com/Bill-A/Correctness-DrivenDevelopment/wiki/1:---Why-...-How)
 
 ## Getting started
 
 Visit our quick-start guide for setting, using and contributing to mpayroll.
 
-More: [Setup for mPayroll](https://github.com/grellinger/payroll/wiki/3:---Setup-for-mPayroll)
+More: [https://github.com/Bill-A/Correctness-DrivenDevelopment/wiki/3:---Setup-for-mPayroll)
