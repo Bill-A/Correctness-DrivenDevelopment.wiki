@@ -4,40 +4,26 @@ Clearly the responses are examples of broad organizational dysfunctions. We sugg
 
 * Use BDD because the feature/system will get tested! We've all seen examples of projects that are behind schedule where the first thing to be cut is testing. This is unlikely to occur if you start with gathering behaviors of a feature and express those behaviors as tests.
 
-* Using behavioral tests to guide (drive) development provides verification that you're building the right feature and not just that the code is correct.
+* Drives collaboration and communication between business and developers.
 
-* Expressing the behavior of the feature in business languages helps to express that you are building the right feature to fulfill a business need.
+* Provides a common language for the whole-team to understand what is being developed.
 
-* BDD helps the business to understand and communicate to the cross-functional team the value of the feature/product and that it fulfills a business need.
+* Allows Business to have quantitative insight on the progress of development.
 
-* BDD is an asset to aid collaboration and conversations between departments, business and technology.
+* Provides business the answer to the question, “What can the software do?” 
 
-    * Gain clarification on scope.
+* Enables the design of interfaces to be explored (experimented upon) early on.
 
 
 ## TDD ...Why
 
-* TDD makes testing a development activity, requiring you to determine "Correct" behavior before you write the code
+* Improves technical architecture - SOLID Principles come for free
 
-    * Motivates us to communicate among stakeholders, QA, users and management to find consensus and expose challenges
+* Results in the least amount of code possible to get the job done
 
-* TDD helps us avoid design decisions that would make our software difficult to change and test
+* Software built from a process of constant incremental change is easy to change later
 
-*   We are testing before we develop the code, so we chose designs that work for our testing needs
-
-*   Practicing TDD we tend to create small classes, with small interfaces, and simple implementations
-
-* TDD leads us to better Object-oriented design
-
-*   SOLID principles - hard to design for but are often a natural effect of TDD
-
-*  The resultant body of comprehensive, executable tests is uniquely empowering
-
-    * Confidence to undertake massive enhancements
-
-    * Great ease testing next iterations of dependencies
-
-    * Confidence to refactor down to the minimal code necessary; confidence to experiment with implementations
+* Fosters collaboration and transparency among developers, QA, immediate business stakeholders and management
 
 * In time it becomes a very satisfying and rewarding way to create software
 
