@@ -1,5 +1,5 @@
 
-## We suggested the development team use a BDD / TDD workflow
+## We recommend that teams use a BDD / TDD workflow
 
 With the conversion of the legacy Batch Payroll System into a real-time mobile web app, it's time to consider a new way to think about not only development but the testing practices that will be utilized. We advised, "Develop it from the outside in, using tests to express the desired behaviors. Write the tests first and then write the code".
 
