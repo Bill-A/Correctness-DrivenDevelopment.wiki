@@ -46,7 +46,7 @@ $ npm run dev
 
 Open a new terminal
 ```bash
-$ npm run cuke-test
+$ npm run cucumber
 ```
 
 ### TDD and Automation Tests 
