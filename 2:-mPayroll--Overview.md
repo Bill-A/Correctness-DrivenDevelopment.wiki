@@ -44,9 +44,9 @@ The mobile web app enables employees to quickly and easily access timesheets, pa
 
 ## History of the Payroll System
 
-![circa 2004](./assets/images/Payroll_mPayroll_2004.png)
-![circa 2008](./assets/images/Payroll_mPayroll_2008.png)
-![circa 2017](./assets/images/Payroll_mPayroll_2017.png)
+![circa 2004](./public/assets/images/Payroll_mPayroll_2004.png)
+![circa 2008](./public/assets/images/Payroll_mPayroll_2008.png)
+![circa 2017](./public/assets/images/Payroll_mPayroll_2017.png)
 
 
 ## We suggested the development team use a BDD / TDD workflow
