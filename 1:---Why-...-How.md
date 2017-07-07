@@ -37,7 +37,7 @@ BDD / TDD, applied successfully, combines the efforts of the whole team, busines
 
 
 (./public/assets/images/BDD_into_TDD.png)
-![BDD into TDD](./public/assets/images/BDD_into_TDD.png)
+![BDD into TDD](https://github.com/Bill-A/Correctness-DrivenDevelopment/blob/master/public/assets/images/BDD_into_TDD.png?raw=true)
 
 ## Where do I get more information on BDD and TDD?
 
