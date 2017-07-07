@@ -28,7 +28,7 @@ And BDD is all about opportunities to improve communication. The purpose of writ
 
 ### Senior Management:
 
-"These dates are important to our business; we're committed to them.  And yes, we see the need for change but planning for it takes too much time."
+* "These dates are important to our business; we're committed to them.  And yes, we see the need for change but planning for it takes too much time."
 
 
 
