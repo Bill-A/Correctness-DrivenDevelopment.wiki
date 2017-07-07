@@ -1,15 +1,5 @@
 We will explore the benefits of software development combining Behavior-Driven Development (BDD) and Test-Driven Development (TDD). We will explore converting an existing batch payroll application into a mobile web app, in a manner showing that it is possible to deliver tested code.
 
-## Where do I get more information on BDD and TDD?
-
-Kent Beck and Dan North are the thought leaders behind the development of TDD and BDD,
-respectively. Below are links to several articles that will provide excellent back story on both methodologies.
-
-* [Testers in TDD teams](https://www.infoq.com/articles/testers-TDD-teams)
-* [Notes on "Test-Driven Development by Example" by Kent Beck](https://stanislaw.github.io/2016/01/25/notes-on-test-driven-development-by-example-by-kent-beck.html)
-* [Dan North on Behavior Driven Development](https://www.infoq.com/interviews/dan-north-bdd)
-* [BDD IS LIKE TDD IF ...](https://dannorth.net/2012/05/31/bdd-is-like-tdd-if/)
-
 ## Problem Statement
 
 We will create an open-source project to expose the benefits of software development combining a BDD and TDD workflow. We will explore converting an existing batch payroll application into a mobile web app,
