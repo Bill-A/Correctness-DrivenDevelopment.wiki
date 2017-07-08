@@ -1,4 +1,4 @@
-We will explore the benefits of software development combining Behavior-Driven Development (BDD) and Test-Driven Development (TDD). We will explore converting an existing batch payroll application into a mobile web app, in a manner showing that it is possible to deliver tested code.
+We will explore the benefits of software development combining Behavior-Driven Development (BDD) and Test-Driven Development (TDD) by exposing an existing batch payroll application to the network.
 
 ## Problem Statement
 
