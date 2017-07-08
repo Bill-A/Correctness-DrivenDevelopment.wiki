@@ -1,6 +1,6 @@
 ## What is this repository for?
 
-A software repo filled with tests and code that together are used to provide Technical Coaching to teams on the what and how of Behavior-Driven Development (BDD) and Test-Driven Development (TDD).  The chronological commits explore converting an existing batch payroll application into a mobile web app, in a manner combining BDD and TDD.
+A software repo filled with tests and code that together are used to provide Technical Coaching to teams on the what and how of Behavior-Driven Development (BDD) and Test-Driven Development (TDD).  The chronological commits and branched provide a step-wise guide for converting the existing batch payroll application into a mobile web app, in a manner combining BDD and TDD.
 
 ## How do I get set up?
 
