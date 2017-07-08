@@ -10,4 +10,7 @@ As a project we will use BDD and TDD as a connected cycle to expose an existing 
 
 Naturally one might ask why perform BDD or even TDD. Isn’t unit testing and manual testing sufficient?
 
-**Another true story**: _I recently conducted a series of full day TDD workshop for an enterprise with numerous legacy Java applications that contained some tests, written after the code was developed._
+> **Another true story**: _I recently conducted a series of full day TDD workshop for an enterprise with numerous legacy Java applications that contained some tests, written after the code was developed._
+
+
+
