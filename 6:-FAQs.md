@@ -7,7 +7,7 @@ Writing tests after is typically not sufficient for several reasons:
 
 The value of TDD is that by default it provides adequate test coverage, such that at a later time other developers can confidently modify the code without the fear of breaking working functionality. 
 
-## Why do BDD? I have analysts to write the requirements.
+## I have analysts to write the requirements so why should I do BDD? 
 
 BDD promotes whole team communication and collaboration.
 
