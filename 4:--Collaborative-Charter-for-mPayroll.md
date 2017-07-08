@@ -1,3 +1,5 @@
+The team, comprised of testers, analyst, business stakeholders and developers, met to Charter (gain an understanding) about mPayroll. 
+
 ## What are you building?
 
 mPayroll is a self-service payroll portal compatible with mobile devices.
