@@ -1,4 +1,4 @@
-The team, comprised of testers, analyst, business stakeholders and developers, met to Charter (gain an understanding) mPayroll. Here is is outcome of those meetings:
+The team, comprised of testers, analyst, business stakeholders and developers, met to Charter (gain an understanding) mPayroll. Following is the Collaborative Charter that is is outcome of those meetings:
 
 ## What are you building?
 
