@@ -9,7 +9,7 @@ The value of TDD is that by default it provides adequate test coverage, such tha
 
 ## I have analysts to write the requirements so why should I do BDD? 
 
-BDD promotes whole team communication and collaboration.
+BDD is not for you, it is for the whole team to communicate and collaborate on what they're building.
 
 ## We find it difficult to sustain a testing pipeline over time. The tests take too long to run. The test are not kept up to date.
 
