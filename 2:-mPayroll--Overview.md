@@ -1,6 +1,6 @@
 ## Problem Statement
 
-We will explore the benefits of software development combining Behavior-Driven Development (BDD) and Test-Driven Development (TDD) by exposing an existing batch payroll application to the network.
+We will explore the benefits of software development combining Behavior-Driven Development (BDD) and Test-Driven Development (TDD) by exposing an existing batch payroll application to the network, for access by applications, browsers and mobile devices. This project is real-world; exposing legacy applications to the network is a typical challenge that many enterprises encounter when needing to extending the life of critical business applications. We will create a ReSTful API wrapper for the payroll application and the required modifications of the payroll application.
 
 ## Existing Application (hypothetical)
 
