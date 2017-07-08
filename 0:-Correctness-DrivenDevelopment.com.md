@@ -1,5 +1,4 @@
-Welcome to the Correctness-Driven Development wiki!
-==================================================
+> Have you heard of Correctness-Driven Development?
 
 Have you heard of Correctness-Driven Development? Perhaps not, but no worries. It is a term recently coined by myself and a fellow engineer as a concept that removes much of the misunderstanding associated with Behavior-Driven Development (BDD) and Test-Driven Development (TDD). The goal of both practices is really quite simple, define correctness before writing code.
 
