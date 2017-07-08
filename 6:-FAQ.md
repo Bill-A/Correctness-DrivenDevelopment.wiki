@@ -1,6 +1,6 @@
 ## Why do TDD? Isn’t writing unit tests after I write the code sufficient?
 
-Writing tests after is typically not sufficient because you are testing that the code you wrote is correct. Which is different than testing (designing) the code correctly. TDD is a design effort which results in the right code that is well tested.
+Writing tests after is typically not sufficient because you are testing that the code you wrote is correct. Which is different than testing (designing) that the code is correct. TDD is a design effort which results in the right code that is well tested.
 
 And once I have adequate test coverage other developers can confidently modify the code. 
 
