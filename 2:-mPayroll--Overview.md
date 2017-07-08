@@ -1,9 +1,6 @@
-We will explore the benefits of software development combining Behavior-Driven Development (BDD) and Test-Driven Development (TDD) by exposing an existing batch payroll application to the network.
-
 ## Problem Statement
 
-We will create an open-source project to expose the benefits of software development combining a BDD and TDD workflow. We will explore converting an existing batch payroll application into a mobile web app,
-in a manner showing that it is possible to deliver on client expectations with high quality tested code.
+We will explore the benefits of software development combining Behavior-Driven Development (BDD) and Test-Driven Development (TDD) by exposing an existing batch payroll application to the network.
 
 ## Existing Application (hypothetical)
 
