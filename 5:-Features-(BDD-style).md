@@ -81,7 +81,7 @@ TODO  Feature: Payroll Admin processes a union service charge for an employee in
 
 # Notes
 
-mPayroll is a RESTful AOI that receives 'request' from Applications, Browsers, Mobile Devices and then calls a java or ruby code (maybe use http://4dev.tech/2016/02/how-to-execute-a-jar-file-with-node-js-child-processes/).
+mPayroll is a RESTful API that receives 'request' from Applications, Browsers, Mobile Devices and then calls a java or ruby code (maybe use http://4dev.tech/2016/02/how-to-execute-a-jar-file-with-node-js-child-processes/).
 
 API Name: mPayroll
 Address: http://Correct-DrivenDevelopment/apimpayroll/employee
