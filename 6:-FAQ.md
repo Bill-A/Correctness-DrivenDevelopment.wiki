@@ -2,7 +2,7 @@
 
 Writing tests after is typically not sufficient because you are testing that the code you wrote is correct. Which is different than testing (designing) that the code is correct. TDD is a design effort which results in the right code that is well tested.
 
-And once I have adequate test coverage other developers can confidently modify the code. 
+And, once you have adequate test coverage other developers can confidently modify the code without the fear of breaking working functionality. 
 
 ## Why do BDD? I have analysts to write the requirements.
 
