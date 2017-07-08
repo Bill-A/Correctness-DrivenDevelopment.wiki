@@ -1,4 +1,4 @@
-The team, comprised of testers, analyst, business stakeholders and developers, met and discussed the features for mPayroll. Herein are the features for the RESTful API to expose this functionality of the payroll application:
+The team, comprised of testers, analyst, business stakeholders and developers, met and discussed the features for mPayroll. Herein are the features for the RESTful API to provide network exposure of the functionality of the payroll application:
 
 Create Employee (POST)
 
