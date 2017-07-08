@@ -63,9 +63,11 @@ Clearly the above responses are examples of broad organizational dysfunctions. W
 
 
 
-Our team based workflow will be to first create a Collaborative Charter and then a Story Map. Next, from the Story Map we select the first slice of features to build.
+
 
 ## BDD and TDD ... How
+
+Our team based workflow will be to first create a Collaborative Charter and then a Story Map. Next, from the Story Map we select the first slice of features to build.
 
 BDD / TDD, applied successfully, combines the efforts of the whole team, business person, a test and software engineer, so consider this workflow. For each feature, first express its behavior in business language, then write a test to express the behavior, run it, watch it fail. Next, conceptualize a solution by either writing the actual code (if straight forward) and you're finish. Or in some situations you will solve implementing the behaviors by writing a small test of the implementation, run it and watch it fail, then write enough code to implement the behavior (make the test pass). Sound confusing? Sound hard? Let's examine this closer.
 
