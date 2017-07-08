@@ -11,6 +11,6 @@ The value of TDD is that by default it provides adequate test coverage, such tha
 
 BDD is not for you, it is for the whole team to communicate and collaborate on what they're building.
 
-## We find it difficult to sustain a testing pipeline over time. The tests take too long to run. The test are not kept up to date.
+## We find it difficult to sustain a testing pipeline. The tests take too long to run. The test are not kept up to date.
 
 It is imperative that the testing pipeline be kept up to date. Your organization must invest in testing!
