@@ -1,12 +1,12 @@
 The team, comprised of testers, analyst, business stakeholders and developers, met and discussed the features for mPayroll. Herein are the features for the RESTful API to provide network exposure of the functionality of the payroll application:
 
-Create Employee (POST)
+Create Employee (POST - submit data on a resource)
 
-Update Employee (PUT)
+Update Employee (PUT - create / update a resource)
 
-Read Employee (GET)
+Read Employee (GET - get a resource)
 
-Delete Employee (DELETE)
+Delete Employee (DELETE - delete a resource)
 
 The initial feedback is that the feature details contain too much implementation detail. The team will revise.
 
