@@ -84,11 +84,13 @@ TODO  Feature: Payroll Admin processes a union service charge for an employee in
 mPayroll is a RESTful API that receives 'request' from Applications, Browsers, Mobile Devices and then calls a java or ruby code (maybe use http://4dev.tech/2016/02/how-to-execute-a-jar-file-with-node-js-child-processes/).
 
 API Name: mPayroll
-Address: http://Correct-DrivenDevelopment/apimpayroll/employee
+Address: http://Correctness-DrivenDevelopment/apimpayroll/employee
 
-| Resource      | Methods                | URI                                        | Description                    |
-| ------------- |:----------------------:| ------------------------------------------:|--------------------------------|
-| employee      | GET, POST, PUT, DELETE | http://mpayroll/api-employees/{EmployeeID} |Contains information about an employee. {EmployeeID} is optional. Format: application/json
+| Resource      | Methods                | URI                                        | Description                       |
+| ------------- |:----------------------:| ------------------------------------------:|-----------------------------------|
+| employee      | GET, POST, PUT, DELETE | http://*/apimpayroll/employees/:id         |Info about employee. ':id' optional. 
+
+Format: application/json
  
 
 
