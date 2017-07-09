@@ -9,7 +9,7 @@ Read Employee (GET - get a resource)
 
 Delete Employee (DELETE - delete a resource)
 
-mPayroll is a RESTful API that receives 'request' from Applications, Browsers, Mobile Devices and then calls a java or ruby code (maybe use http://4dev.tech/2016/02/how-to-execute-a-jar-file-with-node-js-child-processes/).
+mPayroll is a RESTful API that receives 'request' from Applications, Browsers, Mobile Devices and then calls a legacy java code.
 
 API Name: mPayroll
 Address: http://Correctness-DrivenDevelopment/apimpayroll/employee
@@ -102,6 +102,3 @@ TODO  Feature: Payroll Admin processes a union service charge for an employee in
 
 
 
-
-
-[Invoke a java program](http://panbhatt.blogspot.com/2015/11/nodejs-n-java-using-java-code-in-nodejs.html)
