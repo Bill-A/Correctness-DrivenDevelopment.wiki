@@ -29,7 +29,7 @@ Format: application/json
 # Features
 Herein are the features for the RESTful API to provide network exposure of the functionality of the payroll application:
 
-The initial feedback is that the feature details contain too much implementation detail. The team will revise.
+The initial feedback is that the features contain too much implementation detail. The team will revise.
 
     Feature: Payroll Admin needs access to mpayroll service
     
