@@ -1,9 +1,9 @@
 # Notes
 The team, comprised of testers, analyst, business stakeholders and developers, met and discussed the features for mPayroll. 
 
-Create Employee (POST - submit data on a resource)
+Create Employee (POST - insert data on a resource)
 
-Update Employee (PUT - create / update a resource)
+Update Employee (PUT - update a resource)
 
 Read Employee (GET - get a resource)
 
