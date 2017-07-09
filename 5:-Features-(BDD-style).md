@@ -24,7 +24,9 @@ Format: application/json
 
 
 ![circa 2017](https://github.com/Bill-A/Correctness-DrivenDevelopment/blob/master/public/assets/images/Payroll_to_mPayroll_2017_V4.png)
-#Features
+
+
+# Features
 Herein are the features for the RESTful API to provide network exposure of the functionality of the payroll application:
 
 The initial feedback is that the feature details contain too much implementation detail. The team will revise.
