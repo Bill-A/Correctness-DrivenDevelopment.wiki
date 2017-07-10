@@ -4,13 +4,13 @@ The team, comprised of testers, analyst, business stakeholders and developers, m
 ### Notes
 The batch payroll application will be wrapped with a RESTful API to enable network access.   
 
-Create Employee: POST - insert data on a resource
+**C**reate Employee: **POST** - insert data on a resource
 
-Update Employee: PUT - update a resource
+**R**ead Employee: **GET** - get a resource
 
-Read Employee: GET - get a resource
+**U**pdate Employee: **PUT** - update a resource
 
-Delete Employee: DELETE - delete a resource
+**D**elete Employee: **DELETE** - delete a resource
 
 mPayroll is a RESTful API that receives 'request' from Applications, Browsers, Mobile Devices and then calls a legacy java code.
 
