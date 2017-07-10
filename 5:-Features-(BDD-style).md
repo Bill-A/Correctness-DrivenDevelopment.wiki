@@ -1,4 +1,7 @@
-# Notes
+# Features
+Herein are the features for the RESTful API to provide network exposure of the functionality of the payroll application:
+
+## Notes
 The team, comprised of testers, analyst, business stakeholders and developers, met and discussed the features for mPayroll. 
 
 Create Employee (POST - insert data on a resource)
@@ -26,8 +29,6 @@ Format: application/json
 ![circa 2017](https://github.com/Bill-A/Correctness-DrivenDevelopment/blob/master/public/assets/images/Payroll_to_mPayroll_2017_V4.png)
 
 
-# Features
-Herein are the features for the RESTful API to provide network exposure of the functionality of the payroll application:
 
 The initial feedback is that the features contain too much implementation detail. The team will revise.
 
