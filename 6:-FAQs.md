@@ -14,3 +14,5 @@ BDD is not for you, it is for the whole team to communicate and collaborate on w
 ## We find it difficult to sustain a testing pipeline. The tests take too long to run. The test are not kept up to date.
 
 Your organization must invest in testing knowledge and infrastructure!
+
+## We have an application written 16-years ago. Some of the frameworks are no longer supported so it is a candidate for a rewrite. Our plan is to use BDD to automate the entire current user interface. Then we can ...
