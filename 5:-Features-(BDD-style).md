@@ -12,7 +12,6 @@ The batch payroll application will be wrapped with a RESTful API to enable netwo
 
 **D**elete Employee: **DELETE** - delete a resource
 
-mPayroll is a RESTful API that receives 'request' from Applications, Browsers, Mobile Devices and then calls a legacy java code.
 
 API Name: mPayroll
 Address: http://Correctness-DrivenDevelopment/api_mpayroll/employee
@@ -26,7 +25,7 @@ Data format: application/json
  
 
 
-
+mPayroll is a RESTful API that receives 'request' from Applications, Browsers, Mobile Devices and then calls a legacy java code.
 ![circa 2017](https://github.com/Bill-A/Correctness-DrivenDevelopment/blob/master/public/assets/images/Payroll_to_mPayroll_2017_V4.png)
 
 
