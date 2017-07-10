@@ -12,7 +12,7 @@ Delete Employee (DELETE - delete a resource)
 mPayroll is a RESTful API that receives 'request' from Applications, Browsers, Mobile Devices and then calls a legacy java code.
 
 API Name: mPayroll
-Address: http://Correctness-DrivenDevelopment/apimpayroll/employee
+Address: http://Correctness-DrivenDevelopment/api_mpayroll/employee
 
 | Resource      | Methods                | URI                                        | Description                       |
 | ------------- |:----------------------:| ------------------------------------------:|-----------------------------------|
