@@ -1,8 +1,8 @@
 # Features
-Herein are the features for the RESTful API to provide network exposure of the functionality of the payroll application:
+The team, comprised of testers, analyst, business stakeholders and developers, met to discuss the functionality for exposing the batch payroll application to the network. Herein are the **discussion** notes and the features **distilled** from those notes. 
 
-## Notes
-The team, comprised of testers, analyst, business stakeholders and developers, met and discussed the features for mPayroll. 
+### Notes
+The batch payroll application will be wrapped with a RESTful API to enable network access.   
 
 Create Employee (POST - insert data on a resource)
 
