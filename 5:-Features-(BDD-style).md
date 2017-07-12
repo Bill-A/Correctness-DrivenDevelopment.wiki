@@ -2,7 +2,7 @@
 The team, comprised of testers, analyst, business stakeholders and developers, met to discuss the functionality for exposing the batch payroll application to the network. Herein are the **discussion** notes and the features **distilled** from those notes. 
 
 ### Notes
-The batch payroll application will be wrapped with a RESTful API to enable network access.   
+The batch payroll application is exposed to the network via a RESTful API wrapper enabling the following access:   
 
 **C**reate Employee: **POST** - insert data on a resource
 
