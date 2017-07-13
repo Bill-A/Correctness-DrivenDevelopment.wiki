@@ -11,8 +11,7 @@
 * Loved the collaboration. Most involved talk I've been in thus far.
 * Explained the entire process of TDD very relevant topic
 * " Real world " examples
-* Defined three types of testing in detail with good quotes Encouraged robust discussion of
-* QA theory
+* Defined three types of testing in detail with good quotes Encouraged robust discussion of QA theory
 * Participation!
 * Good participation good material
 
