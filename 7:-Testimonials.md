@@ -16,8 +16,8 @@
 * Good participation good material
 
 ## Liked Least
-* Would be nice to have a brief summary at the end of what was transpired
 * Would love to spend the whole day learning from these guys
+* Would be nice to have a brief summary at the end of what was transpired
 * Class members dominating the questions
 * A bit abstract at the beginning but made so much sense by the end when we actually dove into the code
 * Pace was a little slow
