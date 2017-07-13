@@ -22,9 +22,7 @@
 * A bit abstract at the beginning but made so much sense by the end when we actually dove
 * into the code
 * Pace was a little slow
-* Correctness DD. Why create another moniker to what is already named him practiced ? It
-* waters down the message of ADD and TDD and BDD. Also if you wanted to create another
-* bunch of testing practices maybe change to "quality DD" instead of "correctness"
+* Correctness DD. Why create another moniker to what is already named him practiced ? It waters down the message of ADD and TDD and BDD. Also if you wanted to create another bunch of testing practices maybe change to "quality DD" instead of "correctness"
 * How to test if you're not connected to dev team
 * Long
 
