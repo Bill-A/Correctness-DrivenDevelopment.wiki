@@ -25,6 +25,6 @@ Hmmm .... First, using BDD is a great idea. But, you're using it incorrectly. In
 * This is an open-source project to expose the benefits of software development combining BDD (Behavior-Driven Development) and TDD (Test-Driven Development). I'm happy to engage your organization in a lunch-and-learn ("free") to discuss BDD / TDD and how it can result to successful product delivery.
 
  2. My business users cannot code the step definitions so we abandoned BDD.
-* Well ... the business is not on the team to serve as a coder; they are there ti provide product vision.
+* Well ... the business is not on the team to serve as a coder; they are there to provide product vision.
  3. Why aren't you mocking out accesses to the DB.
 * In classical TDD we use tests to inform our design and development. The goal of TDD is not test automation, it is however a beneficial by-product.
