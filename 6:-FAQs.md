@@ -22,8 +22,8 @@ Hmmm .... First, using BDD is a great idea. But, you're using it incorrectly. In
 #### Three questions that I encountered while developing this project.
 
  1. How do I use what you've created?
-	 2. answer
+* answer
  2. My business users cannot code the step definitions so we abandoned BDD.
-	 3. answer
+* answer
  3. Why aren't you mocking out accesses to the DB.
-	 4. answer
+* answer
