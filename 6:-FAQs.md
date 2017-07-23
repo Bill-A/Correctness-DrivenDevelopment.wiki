@@ -22,7 +22,7 @@ Hmmm .... First, using BDD is a great idea. But, you're using it incorrectly. In
 #### Three questions that I encountered while developing this project.
 
  1. How do I use what you've created?
-* This is an open-source project to expose the benefits of software development combining BDD (Behavior-Driven Development) and TDD (Test-Driven Development).
+* This is an open-source project to expose the benefits of software development combining BDD (Behavior-Driven Development) and TDD (Test-Driven Development). I'm happy to engage your organization in a lunch-and-learn ("free") to discuss BDD / TDD and how it can result to successful product delivery.
 
  2. My business users cannot code the step definitions so we abandoned BDD.
 * Well ... the business is not on the team to serve as a coder; they are there ti provide product vision.
