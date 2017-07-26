@@ -1,4 +1,4 @@
-The team, comprised of testers, analyst, business stakeholders and developers, met to Charter (gain an understanding) mPayroll. Following is the Collaborative Charter that is is outcome of those meetings:
+The team, comprised of testers, analyst, business stakeholders and developers, met to Charter (gain an understanding) mPayroll. They make use of the popular product discovery ideation tool,  [the Product Discovery Canvas](ProductDiscoveryCanvas.com). Here is the outcome of those meetings:
 
 ## What are you building?
 
