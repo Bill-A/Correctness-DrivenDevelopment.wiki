@@ -1,6 +1,8 @@
 ## Problem Statement
 
-We will explore the benefits of software development combining Behavior-Driven Development (BDD) and Test-Driven Development (TDD) by exposing an existing batch payroll application to the network, for access by applications, browsers and mobile devices. This project is real-world; exposing legacy applications to the network is a typical challenge that many enterprises encounter when needing to extending the life of critical business applications. We will create a ReSTful API wrapper for an existing payroll application. And we will make the required modifications of the payroll application.
+A real-world challenge that many enterprises encounter is the need to extend the life of critical business applications, perhaps by exposing them over a network for access by services, mobile devices and browsers. 
+
+Herein we will explore the benefits of software development combining Behavior-Driven Development (BDD) and Test-Driven Development (TDD) where no code is written unless first coerced by a test (or written behavior).
 
 ## Existing Application (hypothetical)
 
@@ -16,7 +18,7 @@ The existing application is based on Bob Martin's Payroll Case Study, as detaile
 
 ## Requirements for the Mobile Web App
 
-This company has employees that are in the field 100% of the time and must come into the office, after hours, to fill out timesheets and other payroll information. The company wants a Self-Service Payroll Portal to support their mobile workforce.
+We will create a ReSTful API wrapper for an existing payroll application. And we will make the required modifications of the payroll application. 
 
 The mobile web app enables employees to quickly and easily access timesheets, pay slips, vacation time, sick time and other important information anytime, anywhere and from any mobile device. It should include these features:
 
