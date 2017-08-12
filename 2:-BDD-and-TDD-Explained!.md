@@ -18,7 +18,7 @@ The existing application is based on Bob Martin's Payroll Case Study, as detaile
 
 ## Requirements for the Web App
 
-We will create a ReSTful API wrapper for an existing payroll application. And we will make the required modifications of the payroll application. 
+We will create a ReSTful API wrapper for an existing payroll application. And we will make the required modifications to the payroll application. 
 
 The mobile web app enables employees to quickly and easily access timesheets, pay slips, vacation time, sick time and other important information anytime, anywhere and from any mobile device. It should include these features:
 
