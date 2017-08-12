@@ -20,8 +20,10 @@ The existing application is based on Bob Martin's Payroll Case Study, as detaile
 
 We will create a ReSTful API wrapper for an existing payroll application. And we will make the required modifications to the payroll application. 
 
-The mobile web app enables employees to quickly and easily access timesheets, pay slips, vacation time, sick time and other important information anytime, anywhere and from any mobile device. It should include these features:
+The web app enables easy access to the followiing: add employees, timesheets, pay slips, vacation time, sick time and other important information anytime, anywhere and from any authenticated device in the network. Additionally, it should include these features:
 
+1. developed using BDD and TDD
+1. RESTful API
 1. user authentication
 1. role based authorization
 1. real time data entry
@@ -30,8 +32,7 @@ The mobile web app enables employees to quickly and easily access timesheets, pa
 1. enter timesheets
 1. view status of vacation time, sick time
 1. historical view of timesheets and payslips
-1. developed using BDD/TDD first
-1. modern architecture and language: RESTful API, JavaScript / node
+
 
 ## Features for Release 2
 
