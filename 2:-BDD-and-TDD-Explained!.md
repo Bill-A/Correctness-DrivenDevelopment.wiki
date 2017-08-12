@@ -16,7 +16,7 @@ The existing application is based on Bob Martin's Payroll Case Study, as detaile
 1. in 2008, the business logic code was extracted and used to power a Spring MVC web app
 1. the Spring MVC rewrite has about 15% unit test coverage; unit tests were written after code and are viewed as not beneficial (ie getters and setters)
 
-## Requirements for the Mobile Web App
+## Requirements for the Web App
 
 We will create a ReSTful API wrapper for an existing payroll application. And we will make the required modifications of the payroll application. 
 
